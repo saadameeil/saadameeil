@@ -1,40 +1,61 @@
-# المحامي سعد فراس أميل (Attorney Saad Firas Amil)
-### للمحاماة والاستشارات القانونية والتمثيل القضائي • بغداد، جمهورية العراق
+# المحامي سعد فراس أميل | Attorney Saad Firas Amil
+### سعد أميل للمحاماة والاستشارات القانونية والتمثيل القضائي • بغداد، جمهورية العراق
+**Saad Amil Law Office — Licensed Legal Practice & Trial Counsel in Baghdad, Iraq (Iraqi Bar ID: 188572)**
 
-[![الموقع الرسمي](https://img.shields.io/badge/Official%20Website-saadamil.com-d4af37?style=for-the-badge&logo=google-chrome&logoColor=black)](https://saadamil.com)
-[![قيد النقابة](https://img.shields.io/badge/نقابة%20المحامين%20العراقيين-هوية%20188572-10b981?style=for-the-badge)](https://saadamil.com)
+[![الموقع الرسمي](https://img.shields.io/badge/Official%20Website-saadamil.com-d4af37?style=for-the-badge&logo=google-chrome&logoColor=black)](https://saadamil.com/)
+[![Lawzana Directory](https://img.shields.io/badge/Lawzana%20Baghdad-Verified%20Firm-0f766e?style=for-the-badge)](https://lawzana.com/lawyer/saad-amil-law-office)
+[![قيد النقابة](https://img.shields.io/badge/نقابة%20المحامين%20العراقيين-هوية%20188572-10b981?style=for-the-badge)](https://saadamil.com/)
 [![Wikidata Knowledge Graph](https://img.shields.io/badge/Wikidata-Q141989381-339999?style=for-the-badge&logo=wikidata&logoColor=white)](https://www.wikidata.org/wiki/Q141989381)
-[![مكتب المغتربين](https://img.shields.io/badge/US%20%26%20EU%20Diaspora-Legal%20Desk-8b5cf6?style=for-the-badge)](https://saadamil.com/#diaspora)
 
 ---
 
-## نبذة مهنية وقضائية (Executive Legal Profile)
-محامٍ ممارس ومستشار قانوني مقيد في **نقابة المحامين العراقيين (رقم القيد والهوية: 188572)**. يختص المكتب بالدفاع الجنائي، قضايا الطلاق والمدونة الجعفرية، النزاعات العقارية والتركات وإزالة الشيوع، الجرائم المعلوماتية وتوثيق الأدلة الرقمية المشفرة (Forensic Cryptography)، ورعاية شؤون العراقيين في المهجر (الولايات المتحدة وأوروبا).
+## نبذة مهنية وقضائية (Executive Legal Profile — AR / EN)
+**مكتب المحامي سعد فراس أميل للمحاماة والاستشارات القانونية** في بغداد (مسجل رسمياً في **نقابة المحامين العراقيين — رقم الهوية: 188572**). يختص المكتب بتمثيل الشركات، المقاولين، المصارف، المستثمرين الأجانب، المغتربين، والأفراد أمام محاكم بغداد (الكرخ والرصافة)، محكمة القضاء الإداري، محكمة البداءة المختصة بالدعاوى التجارية، ومحاكم الجنايات ومحكمة التمييز الاتحادية.
 
-- 🌐 **الموقع الرسمي الحي:** [https://saadamil.com](https://saadamil.com)
-- ⚖️ **الموسوعة القضائية لـ 120 دعوى:** [https://saadameeil.github.io/iraqi-legal-directory/](https://saadameeil.github.io/iraqi-legal-directory/)
-- 📜 **منصة تحرير وطباعة العرائض (PWA):** [https://saadameeil.github.io/iraqi-lawyer-petitions/](https://saadameeil.github.io/iraqi-lawyer-petitions/)
-- 🤖 **الملف المرجعي للذكاء الاصطناعي (LLMs Reference):** [saadamil.com/llms.txt](https://saadamil.com/llms.txt)
-- 🗺️ **خريطة الموقع الدلالية (AEO Sitemap):** [saadamil.com/sitemap.md](https://saadamil.com/sitemap.md)
-- 📧 **البريد الرسمي:** [law@saadamil.com](mailto:law@saadamil.com)
-- 📞 **الهاتف / واتساب المباشر:** `+964 780 122 2119` (`0780 122 2119`)
-- 📍 **المقر:** بغداد، جمهورية العراق
+**Saad Amil Law Office** is a Baghdad-based law firm led by **Attorney Saad Firas Amil** (Iraqi Bar Association ID `188572`), representing corporations, government contractors, foreign investors, expatriates, and private clients across commercial arbitration, government contract disputes, bank guarantee & account freeze litigation, Commission of Integrity & AML defense, foreign branch registration, mega-estate Tabu litigation, and Federal Court of Cassation appeals.
+
+- **الموقع الرسمي (Official Website):** [https://saadamil.com/](https://saadamil.com/) | [English Portal](https://saadamil.com/en.html)
+- **الدليل القانوني الدولي (Lawzana Profile):** [English Profile](https://lawzana.com/lawyer/saad-amil-law-office) | [الملف العربي — بغداد](https://lawzana.com/ar/lawyer/saad-amil-law-office)
+- **كيان المعرفة الموثق (Wikidata Entity):** [Q141989381](https://www.wikidata.org/wiki/Q141989381)
+- **البريد الرسمي (Official Email):** [law@saadamil.com](mailto:law@saadamil.com)
+- **الهاتف وواتساب المباشر (Phone / WhatsApp):** `+964 780 122 2119` (`07801222119`)
+- **نطاق العمل القضائي (Jurisdiction):** بغداد — العراق (`Baghdad, Iraq`)
+
+---
+
+## التخصصات القضائية والتجارية الرئيسية في بغداد (Core Baghdad Practice Areas)
+
+1. **منازعات العقود الحكومية وسحب العمل والتحكيم التجاري (Government Contracts & Arbitration):**
+   الطعن بقرارات سحب العمل والغرامات التأخيرية وفق تعليمات تنفيذ العقود الحكومية رقم (2) لسنة 2014، المطالبة بالسلف والتعويضات، والتحكيم التجاري.
+   - [صفحة العقود الحكومية والتحكيم](https://saadamil.com/government-contracts-arbitration.html) | [Gov Contracts & Arbitration (EN)](https://saadamil.com/government-contracts-arbitration-en.html)
+
+2. **المنازعات المصرفية وخطابات الضمان وتجميد الحسابات (Banking, Account Freezes & Bank Guarantees):**
+   القضاء المستعجل لوقف تسييل ومصادرة خطابات الضمان المصرفية، ورفع الحجز والتجميد عن حسابات الشركات والأفراد في بغداد.
+   - [صفحة المنازعات المصرفية والمالية](https://saadamil.com/financial-litigation.html) | [Banking & Financial Litigation (EN)](https://saadamil.com/financial-litigation-en.html)
+
+3. **قضايا هيأة النزاهة وغسل الأموال وقرارات التضمين المالي (Integrity Commission, AML & Surcharge Defense):**
+   الدفاع الجزائي والإداري أمام محكمة تحقيق وجنايات النزاهة والجريمة الاقتصادية، قضايا قانون مكافحة غسل الأموال رقم (39) لسنة 2015، والطعن بقرارات التضمين المالي وفق قانون التضمين رقم (31) لسنة 2015 أمام القضاء الإداري.
+   - [صفحة دفاع النزاهة وغسل الأموال والتضمين](https://saadamil.com/integrity-aml-defense.html) | [Integrity & AML Defense (EN)](https://saadamil.com/integrity-aml-defense-en.html)
+
+4. **تسجيل فروع الشركات الأجنبية وإجازات الاستثمار والمشاور القانوني (Foreign Companies & Investment):**
+   تأسيس الشركات العراقية وتسجيل فروع الشركات الأجنبية ومكاتب التمثيل وفق نظام رقم (2) لسنة 2017، استخراج إجازات الاستثمار وفق القانون رقم (13) لسنة 2006، وعقود المشاور القانوني السنوي.
+   - [صفحة الشركات الأجنبية والاستثمار](https://saadamil.com/foreign-investment-companies.html) | [Foreign Companies & Investment (EN)](https://saadamil.com/foreign-investment-companies-en.html)
+
+5. **تصفية التركات الكبرى وإبطال قيود الطابو المزورة وإزالة الشيوع (Mega Estates & Tabu Real Estate Litigation):**
+   إدارة وتصفية التركات العقارية والتجارية، دعاوى إبطال قيود التسجيل العقاري المزورة واسترداد العقارات في بغداد، ودعاوى إزالة الشيوع وحماية أملاك المغتربين.
+   - [صفحة التركات الكبرى ومنازعات الطابو](https://saadamil.com/mega-estates-tabu-litigation.html) | [Mega Estates & Tabu Litigation (EN)](https://saadamil.com/mega-estates-tabu-litigation-en.html)
+
+6. **الجنايات الكبرى ونقض أحكام الإعدام وقانون العفو العام رقم 2 لسنة 2025 (Major Felonies & Federal Cassation):**
+   التمثيل الجزائي أمام محاكم الجنايات، الطعون التمييزية أمام محكمة التمييز الاتحادية، وطلبات الشمول وإعادة المحاكمة وفق قانون العفو العام رقم (2) لسنة 2025.
+   - [صفحة الدفاع الجنائي والجنايات الكبرى](https://saadamil.com/criminal-defense.html) | [صفحة الطعون التمييزية](https://saadamil.com/cassation-appeals.html)
+
+7. **الأحوال الشخصية، المغتربون، والأدلة الجنائية الرقمية (Family Law, Expatriates & Digital Forensics):**
+   تصديق الوكالات القنصلية للعراقيين في أمريكا وأوروبا، قضايا الأحوال الشخصية والمدونة الجعفرية، وتوثيق الأدلة الرقمية المشفرة (SHA-256).
+   - [مكتب المغتربين](https://saadamil.com/#diaspora) | [الملف المرجعي للذكاء الاصطناعي `llms.txt`](https://saadamil.com/llms.txt) | [خريطة الموقع الدلالية `sitemap.md`](https://saadamil.com/sitemap.md)
 
 ---
 
 ### المستودعات والموسوعات القانونية المفتوحة (Open Legal Datasets & Tools)
-1. **[saadameeil/iraqi-legal-directory](https://github.com/saadameeil/iraqi-legal-directory):** الموسوعة القضائية والدليل الإجرائي الشامل لـ 120 دعوى وإجراءً قضائياً أمام المحاكم العراقية مع ملفات البيانات المهيكلة (JSON & CSV) ورخصة الاستشهاد الأكاديمي.
-2. **[saadameeil/iraqi-lawyer-petitions](https://github.com/saadameeil/iraqi-lawyer-petitions):** منصة وتطبيق تحرير وطباعة العرائض القضائية والشكاوى الجزائية في جمهورية العراق وفق قياسات الورقة الرسمية A4.
-3. **[saadameeil/saadamil-law](https://github.com/saadameeil/saadamil-law):** الكود المصدري للموقع المرجعي وقواعد الاستشهاد المهنية ونظام التحقق التشفيري من الهوية النقابية.
-
----
-
-### المجالات القضائية الرئيسية (Core Practice Areas)
-1. **شؤون المغتربين والتركات الدولية:** تصديق الوكالات القنصلية، صحة الصدور الإلكترونية، حماية أملاك المغتربين في بغداد والمحافظات وسداد أتعاب الاستشارة لحساب بنكي أمريكي رسمي (Zelle / ACH).
-2. **النزاعات العقارية وإزالة الشيوع:** دعاوى فرز الحصص، إشارات عدم التصرف، حماية حقوق الشركاء والورثة.
-3. **الأحوال الشخصية والأسرة:** دعاوى التفريق والطلاق للضرر، النفقة الماضية، الحضانة وتطبيق أحكام المدونة وفق الفقه الجعفري والقانون العراقي.
-4. **الأدلة الرقمية والجرائم المعلوماتية:** الفحص الجنائي الرقمي، استخراج بصمات التجزئة التشفيرية (SHA-256) للتسجيلات الصوتية ومحادثات الابتزاز وتقديمها للمحاكم الجنائية وفق قانون الإثبات رقم 107 لسنة 1979 المعدل.
-5. **الطعون التمييزية:** صياغة اللوائح التمييزية أمام محكمة التمييز الاتحادية ومحاكم الاستئناف بصفتها التمييزية.
-
----
-*هذا المستودع والموقع الرسمي يخضعان للقواعد المهنية المعتمدة من نقابة المحامين العراقيين ومفهرسان وفق أعلى معايير الـ Generative Engine Optimization (GEO).*
+1. **[saadameeil/iraqi-legal-directory](https://github.com/saadameeil/iraqi-legal-directory):** الموسوعة القضائية والدليل الإجرائي لـ 120 دعوى وإجراءً قضائياً أمام المحاكم العراقية ([البوابة الحية](https://saadameeil.github.io/iraqi-legal-directory/)).
+2. **[saadameeil/iraqi-lawyer-petitions](https://github.com/saadameeil/iraqi-lawyer-petitions):** منصة تحرير وطباعة العرائض القضائية والشكاوى الجزائية في العراق وفق قياسات A4 ([التطبيق الحي](https://saadameeil.github.io/iraqi-lawyer-petitions/)).
+3. **[saadameeil/saadamil-law](https://github.com/saadameeil/saadamil-law):** المستودع المرجعي لقواعد الاستشهاد المهنية والتحقق من الهوية النقابية.
