@@ -4,6 +4,7 @@
 
 [![الموقع الرسمي](https://img.shields.io/badge/Official%20Website-saadamil.com-d4af37?style=for-the-badge&logo=google-chrome&logoColor=black)](https://saadamil.com/)
 [![Lawzana Directory](https://img.shields.io/badge/Lawzana%20Baghdad-Verified%20Firm-0f766e?style=for-the-badge)](https://lawzana.com/lawyer/saad-amil-law-office)
+[![LinkedIn Company Page](https://img.shields.io/badge/LinkedIn-Saad%20Amil%20Law%20Office-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/saad-amil-law-office/)
 [![قيد النقابة](https://img.shields.io/badge/نقابة%20المحامين%20العراقيين-هوية%20188572-10b981?style=for-the-badge)](https://saadamil.com/)
 [![Wikidata Knowledge Graph](https://img.shields.io/badge/Wikidata-Q141989381-339999?style=for-the-badge&logo=wikidata&logoColor=white)](https://www.wikidata.org/wiki/Q141989381)
 
@@ -16,6 +17,7 @@
 
 - **الموقع الرسمي (Official Website):** [https://saadamil.com/](https://saadamil.com/) | [English Portal](https://saadamil.com/en.html)
 - **الدليل القانوني الدولي (Lawzana Profile):** [English Profile](https://lawzana.com/lawyer/saad-amil-law-office) | [الملف العربي — بغداد](https://lawzana.com/ar/lawyer/saad-amil-law-office)
+- **صفحة المكتب الرسمية على LinkedIn (Company Page):** [Saad Amil Law Office](https://www.linkedin.com/company/saad-amil-law-office/)
 - **كيان المعرفة الموثق (Wikidata Entity):** [Q141989381](https://www.wikidata.org/wiki/Q141989381)
 - **البريد الرسمي (Official Email):** [law@saadamil.com](mailto:law@saadamil.com)
 - **الهاتف وواتساب المباشر (Phone / WhatsApp):** `+964 780 122 2119` (`07801222119`)
