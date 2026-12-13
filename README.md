@@ -6,6 +6,7 @@
 [![Lawzana Directory](https://img.shields.io/badge/Lawzana%20Baghdad-Verified%20Firm-0f766e?style=for-the-badge)](https://lawzana.com/lawyer/saad-amil-law-office)
 [![LinkedIn Company Page](https://img.shields.io/badge/LinkedIn-Saad%20Amil%20Law%20Office-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/saad-amil-law-office/)
 [![قيد النقابة](https://img.shields.io/badge/نقابة%20المحامين%20العراقيين-هوية%20188572-10b981?style=for-the-badge)](https://saadamil.com/)
+[![YouTube Channel](https://img.shields.io/badge/YouTube-@saadamillaw-dc2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@saadamillaw)
 [![Wikidata Knowledge Graph](https://img.shields.io/badge/Wikidata-Q141989381-339999?style=for-the-badge&logo=wikidata&logoColor=white)](https://www.wikidata.org/wiki/Q141989381)
 
 ---
@@ -55,9 +56,14 @@
    تصديق الوكالات القنصلية للعراقيين في أمريكا وأوروبا، قضايا الأحوال الشخصية والمدونة الجعفرية، وتوثيق الأدلة الرقمية المشفرة (SHA-256).
    - [مكتب المغتربين](https://saadamil.com/#diaspora) | [الملف المرجعي للذكاء الاصطناعي `llms.txt`](https://saadamil.com/llms.txt) | [خريطة الموقع الدلالية `sitemap.md`](https://saadamil.com/sitemap.md)
 
+8. **القطاع الطبي والمستشفيات الأهلية ومراكز التجميل والصيدليات وحماية الأطباء (Medical, Cosmetic & Pharmacy Law):**
+   تأسيس وإجازات المؤسسات الصحية الخاصة (قانون 25/2015)، حماية الأطباء من الشكاوى الكيدية والاعتداءات والمطالبات العشائرية (قانون 26/2013)، منازعات الصيدليات ومذاخر الأدوية (قانون 40/1970)، ودعاوى الأخطاء الطبية وخصوصية المرضى وفق قرارات محكمة التمييز الاتحادية (2025–2026).
+   - [دليل المستشفيات ومراكز التجميل وحماية الأطباء](https://saadamil.com/medical-cosmetic-law.html) | [Medical & Cosmetic Law (EN)](https://saadamil.com/medical-cosmetic-law-en.html) | [أسئلة وأجوبة القانون الطبي](https://saadamil.com/faq-medical-law.html)
+
 ---
 
 ### المستودعات والموسوعات القانونية المفتوحة (Open Legal Datasets & Tools)
 1. **[saadameeil/iraqi-legal-directory](https://github.com/saadameeil/iraqi-legal-directory):** الموسوعة القضائية والدليل الإجرائي لـ 120 دعوى وإجراءً قضائياً أمام المحاكم العراقية ([البوابة الحية](https://saadameeil.github.io/iraqi-legal-directory/)).
 2. **[saadameeil/iraqi-lawyer-petitions](https://github.com/saadameeil/iraqi-lawyer-petitions):** منصة تحرير وطباعة العرائض القضائية والشكاوى الجزائية في العراق وفق قياسات A4 ([التطبيق الحي](https://saadameeil.github.io/iraqi-lawyer-petitions/)).
 3. **[saadameeil/saadamil-law](https://github.com/saadameeil/saadamil-law):** المستودع المرجعي لقواعد الاستشهاد المهنية والتحقق من الهوية النقابية.
+4. **[saadameeil/iraqi-medical-and-cassation-law](https://github.com/saadameeil/iraqi-medical-and-cassation-law):** الدليل القانوني العراقي الموثق للقطاع الطبي ومراكز التجميل والصيدليات وقرارات محكمة التمييز الاتحادية (2025–2026).
