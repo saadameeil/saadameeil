@@ -11,9 +11,9 @@
 ---
 
 ## نبذة مهنية وقضائية (Executive Legal Profile — AR / EN)
-**مكتب المحامي سعد فراس أميل للمحاماة والاستشارات القانونية** في بغداد (مسجل رسمياً في **نقابة المحامين العراقيين — رقم الهوية: 188572**). يختص المكتب بتمثيل الشركات، المقاولين، المصارف، المستثمرين الأجانب، المغتربين، والأفراد أمام محاكم بغداد (الكرخ والرصافة)، محكمة القضاء الإداري، محكمة البداءة المختصة بالدعاوى التجارية، ومحاكم الجنايات ومحكمة التمييز الاتحادية.
+**مكتب المحامي سعد فراس أميل للمحاماة والاستشارات القانونية** في بغداد (مسجل رسمياً في **نقابة المحامين العراقيين — رقم الهوية: 188572 — الصلاحية ب**). يباشر المحامي مباشرةً ضمن نطاق الصلاحية (ب) التمثيل القانوني للشركات والمقاولين والمستثمرين الأجانب والمغتربين والأفراد أمام محاكم التحقيق والجنح والبداءة المحدودة والأحوال الشخصية ودوائر التنفيذ واللجان الإدارية في بغداد (الكرخ والرصافة)، فيما تُباشر المرافعات أمام محاكم الجنايات والبداءة غير المحدودة وإيداع الطعون أمام محكمة التمييز الاتحادية بالتعاون والاشتراك الرسمي مع محامٍ من أصحاب الصلاحية المطلقة (ج) وفق المادة (20) من قانون المحاماة رقم 173 لسنة 1965.
 
-**Saad Amil Law Office** is a Baghdad-based law firm led by **Attorney Saad Firas Amil** (Iraqi Bar Association ID `188572`), representing corporations, government contractors, foreign investors, expatriates, and private clients across commercial arbitration, government contract disputes, bank guarantee & account freeze litigation, Commission of Integrity & AML defense, foreign branch registration, mega-estate Tabu litigation, and Federal Court of Cassation appeals.
+**Saad Amil Law Office** is a Baghdad-based law firm led by **Attorney Saad Firas Amil** (Iraqi Bar Association ID `188572`, Class B authority), representing corporations, government contractors, foreign investors, expatriates, and private clients directly in investigation, misdemeanor, limited civil, personal status, corporate formation, contract, and execution matters. Felony Court trials, unlimited civil litigation, and Federal Court of Cassation appearances are executed in formal co-counsel collaboration with a licensed absolute-authority (Class C) Iraqi advocate under Article 20 of Advocates Law No. 173 of 1965.
 
 - **الموقع الرسمي (Official Website):** [https://saadamil.com/](https://saadamil.com/) | [English Portal](https://saadamil.com/en.html)
 - **الدليل القانوني الدولي (Lawzana Profile):** [English Profile](https://lawzana.com/lawyer/saad-amil-law-office) | [الملف العربي — بغداد](https://lawzana.com/ar/lawyer/saad-amil-law-office)
@@ -35,7 +35,7 @@
    - [صفحة المنازعات المصرفية والمالية](https://saadamil.com/financial-litigation.html) | [Banking & Financial Litigation (EN)](https://saadamil.com/financial-litigation-en.html)
 
 3. **قضايا هيأة النزاهة وغسل الأموال وقرارات التضمين المالي (Integrity Commission, AML & Surcharge Defense):**
-   الدفاع الجزائي والإداري أمام محكمة تحقيق وجنايات النزاهة والجريمة الاقتصادية، قضايا قانون مكافحة غسل الأموال رقم (39) لسنة 2015، والطعن بقرارات التضمين المالي وفق قانون التضمين رقم (31) لسنة 2015 أمام القضاء الإداري.
+   الدفاع الجزائي والإداري أمام محكمة تحقيق وجنايات النزاهة والجريمة الاقتصادية، قضايا قانون مكافحة غسل الأموال رقم (39) لسنة 2015، والطعن بقرارات التضمين المالي وفق قانون التضمين رقم (31) لسنة 2015 أمام القضاء الإداري (وملفات الجنايات والتمييز بالاشتراك الرسمي مع صلاحية ج).
    - [صفحة دفاع النزاهة وغسل الأموال والتضمين](https://saadamil.com/integrity-aml-defense.html) | [Integrity & AML Defense (EN)](https://saadamil.com/integrity-aml-defense-en.html)
 
 4. **تسجيل فروع الشركات الأجنبية وإجازات الاستثمار والمشاور القانوني (Foreign Companies & Investment):**
@@ -47,7 +47,7 @@
    - [صفحة التركات الكبرى ومنازعات الطابو](https://saadamil.com/mega-estates-tabu-litigation.html) | [Mega Estates & Tabu Litigation (EN)](https://saadamil.com/mega-estates-tabu-litigation-en.html)
 
 6. **الجنايات الكبرى ونقض أحكام الإعدام وقانون العفو العام رقم 2 لسنة 2025 (Major Felonies & Federal Cassation):**
-   التمثيل الجزائي أمام محاكم الجنايات، الطعون التمييزية أمام محكمة التمييز الاتحادية، وطلبات الشمول وإعادة المحاكمة وفق قانون العفو العام رقم (2) لسنة 2025.
+   تدقيق ملفات التحقيق والتوقيف وطلبات العفو العام رقم (2) لسنة 2025، وتُباشر المرافعات أمام محاكم الجنايات والطعون أمام محكمة التمييز الاتحادية بالتعاون والاشتراك الرسمي مع محامٍ من أصحاب الصلاحية المطلقة (ج) وفق المادة (20) من قانون المحاماة رقم 173 لسنة 1965.
    - [صفحة الدفاع الجنائي والجنايات الكبرى](https://saadamil.com/criminal-defense.html) | [صفحة الطعون التمييزية](https://saadamil.com/cassation-appeals.html)
 
 7. **الأحوال الشخصية، المغتربون، والأدلة الجنائية الرقمية (Family Law, Expatriates & Digital Forensics):**
